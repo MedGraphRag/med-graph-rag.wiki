@@ -74,7 +74,7 @@
 **3. End-to-End MVP and Relation Validation**
 
 - Normalizing and consolidating drug names using vector embeddings.
-- Importing the first 5,000 verified relationships into Neo4j and optimizing database indexes.
+- Importing an initial set of verified relationships into Neo4j and optimizing database indexes.
 - Building the MVP: `Input: 2 diagnoses + a medication -> Neo4j identifies a contraindication path -> LLM generates an explanation -> Results displayed in the UI`.
 - Interim project defense.
 
